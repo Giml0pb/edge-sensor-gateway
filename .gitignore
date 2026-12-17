@@ -1,0 +1,38 @@
+# Build artifacts
+build/
+build-*/
+out/
+*.o
+*.a
+*.so
+*.elf
+*.bin
+*.hex
+*.map
+
+# Buildroot / QEMU runtime outputs
+br2-output/
+images/
+*.img
+*.qcow2
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Security: never commit private signing keys or local secrets
+*.key
+*.pem
+keys/private/
+.env
+.env.*
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
